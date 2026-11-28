@@ -55,9 +55,7 @@ DOMAIN-SUFFIX,oaistatic.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,oaiusercontent.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,sora.com,🏠住宅出口-勿选
 
-# ==================================================
-# Google / Gemini / NotebookLM / Gmail
-# ==================================================
+# Google / Gemini / Antigravity / NotebookLM
 DOMAIN-SUFFIX,google.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,googleapis.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,gstatic.com,🏠住宅出口-勿选
@@ -66,6 +64,10 @@ DOMAIN-SUFFIX,gmail.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,recaptcha.net,🏠住宅出口-勿选
 DOMAIN-SUFFIX,deepmind.com,🏠住宅出口-勿选
 DOMAIN-SUFFIX,withgoogle.com,🏠住宅出口-勿选
+DOMAIN-SUFFIX,antigravity.google,🏠住宅出口-勿选
+DOMAIN-SUFFIX,ai.google,🏠住宅出口-勿选
+DOMAIN-SUFFIX,gemini.google,🏠住宅出口-勿选
+DOMAIN-SUFFIX,labs.google,🏠住宅出口-勿选
 
 # ==================================================
 # Perplexity
